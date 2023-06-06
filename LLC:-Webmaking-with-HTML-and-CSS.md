@@ -23,7 +23,7 @@
 
 #### Named colours
 
-* Some colours can be specified by name, e.g., `background-color: red;` `#FF0000`
+* Some colours can be specified by name, e.g., `background-color: red;`
 * Note that the color name is _not_ enclosed in quotes, i.e., it is `red` and *__not__* `'red'`.
 * Select named colours, some of which are used in the starter project, include:
   * `darkslategray`
