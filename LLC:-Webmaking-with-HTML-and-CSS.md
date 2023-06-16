@@ -44,3 +44,11 @@
 #### Hexadecimal
 
 #### RGB
+*[MDN Web Docs References - `rgb()`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgb)*
+
+* Colours can be specified using an expression,`rgb( R, G, B)` where each of `R`, `G`, and `B` refer to the amount of red, green, and blue present in a colour.
+* `R`, `G`, and `B` can be written in one of three ways:
+  1. as a `number`, between `0%` and `255`. e.g. `rgb(31 120 50)` (dark green)
+  2. as a `percentage`, between `0` and `100%`, e.g. `rgb(30% 20% 50%)` (purple)
+  3. using the keyword `none`
+* All of the values must be of the same type (i.e., all numbers or all percentages) *or* `none`
