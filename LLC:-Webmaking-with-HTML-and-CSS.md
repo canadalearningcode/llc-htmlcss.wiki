@@ -29,9 +29,45 @@
 ```
 ### HTML element reference (alphabetical)
 
+#### Anchor
+```html
+<a href="https://canadalearningcode.ca">Visit Canada Learning Code's website to find out about us</a>
+```
+
+#### Basic elements
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title></title>
+  </head>
+  <body>
+    <!-- page content -->
+  </body>
+</html>
+```
+* Elements that should be included on every web page.
+
+
+#### Emphasis
+```html
+<em></em>
+```
+
+#### Head (basic element)
+```html
+<head>
+  <!-- head content, like scripts or style sheets, goes here -->
+</head>
+```
+* Not to be confused with headings or the [`header` element](#header), the `head` element contains extra information for a web page, such as links to scripts and external style sheets.
+* No element in `head` is displayed on a web page *per se*, though elements in head (like `style`) can affect how other web page elements are styled or displayed.
+* *See [basic elements](#basic-elements)*.
+
 #### Headings
 ```html
-<h1>Webpage title<h1>
+<h1>Web page title<h1>
 
   <h2>Section 1 heading or title</h2>
     <h3>Section 1 subheading A</h3>
@@ -43,15 +79,63 @@
 * 6 levels, `h1` to `h6`.
 * `h1` is the highest-level (most important) heading and there should only ever be one per page.
 
+#### HTML (basic element)
+```html
+<html>
+  ... web page content goes here ...
+</html>
+```
+* The root element; contains all other HTML elements that are part of a web page.
+* *See [basic elements](#basic-elements)*.
+
 #### List item
 *See the entry for [unordered list and list items](#unordered-list-and-list-items)*
 
+#### Main
+```html
+<main>
+  Main web page content goes in here!
+</main>
+```
+* `main` is a sectioning element used to contain/indicate the main or central content on a web page.
+* There should only be one `main` element per web page and its typically a direct child of the `body` element.
+
+#### Mark
+```html
+<mark></mark>
+```
+
 #### Paragraph
 ```html
-<p>  </p>
+<p>Here is some web page text.</p>
 ```
 * Despite its name, used to contain any amount of regular page text.
  
+#### Section
+```html
+<section>
+  This section is about topic A.
+</section>
+<section>
+  This section is about topic B.
+</section>
+```
+* `section` is a sectioning element used to separate and group web page content into related sections.
+
+#### Side comment
+```html
+<small></small>
+```
+
+#### Small
+*See entry for [side comment](#side-comment).
+
+#### Strong
+```html
+<p>The strong element can be used to <strong>really emphasize</strong> important text.</p>
+```
+* `strong` is a content element that is, by default, equivalent to applying bold styling to the text contained within it.
+
 #### Unordered list and list items
 ```html
 <ul>
