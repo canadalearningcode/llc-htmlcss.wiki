@@ -18,7 +18,7 @@
 1. **HTML is made of elements.**
 2. **Elements are created using tags.**
 3. **Tags use angle brackets**, e.g. `<h1> ... </h1>` and *usually* (though not always) **come in pairs**, which are put at the start and end of the content they contain `<p> Content goes here </p>`. 
-   * *The start and end tags share the same element name however the end tag has a forward slash to distinguish it from the start tag, e.g. `<strong>` and `</strong>`.*
+   * *An element's start and end tags share the name of the element however the end tag has a forward slash to distinguish it from the start tag, e.g. `<strong>` and `</strong>`.*
 4. **Most elements can (and often do) contain other elements**, e.g. a `main` element containing a `section` element:
 ```html
 <main>
@@ -49,6 +49,19 @@
 ```
 * Elements that should be included on every web page.
 
+#### Body
+```html
+<body>
+  <!-- web page content to be displayed goes in here -->
+</body>
+```
+#### DOCTYPE
+```html
+<!DOCTYPE html>
+```
+* Needs to be the absolute first thing in an HTML document.
+* Identifies the rest of the document (web page) as following the HTML standard, which helps browsers to properly display the document.
+* *See [basic elements](#basic-elements)*. 
 
 #### Emphasis
 ```html
