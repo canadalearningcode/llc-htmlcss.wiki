@@ -4,15 +4,67 @@
 
 ## Links
 
-* Slides:
-* Learner reference:
-* Development environment & starter project:
+* Slides: [https://bit.ly/llc-html2](https://bit.ly/llc-html2) (Google Slides)
+* Learner reference: 👈 *YOU ARE HERE*
+* Development environment & starter project: [https://bit.ly/llc-html2-ide](https://bit.ly/llc-html2-ide) (CodeSandbox.io)
 
 ## Extras
 
 # Learner resources
 
 ## HTML reference
+
+### HTML fundamentals
+1. **HTML is made of elements.**
+2. **Elements are created using tags.**
+3. **Tags use angle brackets**, e.g. `<h1> ... </h1>` and *usually* (though not always) **come in pairs**, which are put at the start and end of the content they contain `<p> Content goes here </p>`. 
+   * *The start and end tags share the same element name however the end tag has a forward slash to distinguish it from the start tag, e.g. `<strong>` and `</strong>`.*
+4. **Most elements can (and often do) contain other elements**, e.g. a `main` element containing a `section` element:
+```html
+<main>
+  <section>
+    Some section content here
+  </section>
+</main>
+```
+### HTML element reference (alphabetical)
+
+#### Headings
+```html
+<h1>Webpage title<h1>
+
+  <h2>Section 1 heading or title</h2>
+    <h3>Section 1 subheading A</h3>
+    <h3>Section 1 subheading B</h3>
+
+  <h2>Section 2 heading or title</h2>
+    <h3>Section 2 subheading A </h3>
+```
+* 6 levels, `h1` to `h6`.
+* `h1` is the highest-level (most important) heading and there should only ever be one per page.
+
+#### List item
+*See the entry for [unordered list and list items](#unordered-list-and-list-items)*
+
+#### Paragraph
+```html
+<p>  </p>
+```
+* Despite its name, used to contain any amount of regular page text.
+ 
+#### Unordered list and list items
+```html
+<ul>
+  <li>List item 1</li>
+  <li>List item 2</li>
+  <li>List item 3</li>
+</ul>
+```
+* Combination of `ul` and `li` elements
+* `<ul> ... </ul>` container for the items in the list.
+* `<li> ... </li>` element for each list item. 
+* Unordered list = bulleted list (a numbered list uses the ordered `ol` element)
+
 
 ## CSS reference
 
