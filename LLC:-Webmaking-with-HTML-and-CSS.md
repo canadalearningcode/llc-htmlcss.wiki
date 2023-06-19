@@ -5,7 +5,7 @@
 ## Links
 
 * Slides: [https://bit.ly/llc-html2](https://bit.ly/llc-html2) (Google Slides)
-* Learner reference: 👈 *YOU ARE HERE*
+* Learner reference: [https://bit.ly/llc-html2-refs](https://bit.ly/llc-html2-refs) 👈 *YOU ARE HERE*
 * Development environment & starter project: [https://bit.ly/llc-html2-ide](https://bit.ly/llc-html2-ide) (CodeSandbox.io)
 
 ## Extras
