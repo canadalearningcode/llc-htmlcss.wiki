@@ -1,6 +1,8 @@
 # Information
 
-## Current versions
+## Versions
+* Current: `2.0.0-a.3`
+* Previous: `1.0.0`
 
 ## Links
 
