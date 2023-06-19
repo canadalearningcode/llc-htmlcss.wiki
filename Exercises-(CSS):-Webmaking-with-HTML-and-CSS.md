@@ -20,11 +20,19 @@ Let's write some CSS rules to change the background color of some of our element
 ### Code snippets
 </summary>
 
-* Task 1 solution (the other tasks follow this pattern).
+* Adding a style element and the solution for task 1 (the other tasks follow this pattern).
 ```html
-<style>
-  header { background-color: mediumvioletred; }
-</style>
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      header { background-color: mediumvioletred; }
+    </style>
+  </head>
+  <body>
+    <!-- body content -->
+  </body>
+</html>
 ```
 </details>
 
