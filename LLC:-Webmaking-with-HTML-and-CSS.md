@@ -1,18 +1,20 @@
 # Information
 
-## Versions
-* Current: `2.0.0-a.3`
-* Previous: `1.0.0`
-
 ## Links
 
 * Slides: [https://bit.ly/llc-html2](https://bit.ly/llc-html2) (Google Slides)
 * Learner reference: [https://bit.ly/llc-html2-refs](https://bit.ly/llc-html2-refs) 👈 *YOU ARE HERE*
 * Development environment & starter project: [https://bit.ly/llc-html2-ide](https://bit.ly/llc-html2-ide) (CodeSandbox.io)
 
-## Extras
+# Learner references
 
-# Learner resources
+## Navigation
+
+* [HTML language reference](#html-reference) (👇 below)
+* [CSS language reference](#css-reference) (👇 below)
+* Exercise instructions (follow along):
+  * [[ HTML exercises (#1-4) | Exercises-(HTML):-Webmaking-with-HTML-and-CSS ]] 
+  * [[ CSS exercises & stretch concepts (#5-10) | Exercises-(CSS):-Webmaking-with-HTML-and-CSS ]]
 
 ## HTML reference
 
