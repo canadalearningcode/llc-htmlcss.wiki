@@ -38,3 +38,82 @@ Let's write some CSS rules to change the background color of some of our element
 
 ***
 
+## Exercise 6: Using `rgb` colors
+
+`rgb(R, G, B)`, where `R`, `G`, and `B` can be numbers (`0` to `255`), percentages (`0%` to `100%`), or `none`.
+
+### Instructions
+
+*For this short exercise,* **create CSS rules based on the instructions below:**
+1. Set the `background-color` property of your `h1` element to `rgb(68,68,68)` (dark grey).
+2. Set the `color` property of your `header` element to a bright yellow or gold color using an `rgb` expression. *Hint: red and green should dominate for yellows and golds.*
+
+### Hints
+* *Don't forget that your CSS goes inside your `style` element!*
+* Follow the CSS syntax pattern: `selector { property: value; }` using an `rgb` expression for the `value`. 
+
+<details>
+<summary>
+
+### Code snippets
+</summary>
+
+* Using an `rgb` expression to set the `background-color` property of `header` elements to a pale blue.
+```css
+      header { background-color: rgb(65, 120, 240); }
+```
+
+</details>
+
+***
+
+## Exercise 7: CSS classes
+
+### Instructions
+
+
+```html
+<h1>Getting started with 
+  <span class="big">HTML and CSS</span>
+</h1>
+```
+
+**Together**, let's first add a `span` element with the `big` class (i.e., `class="big"`) inside our `h1` element. Then, let's:
+1. Create a CSS rule for the class selector, `.big`. 
+2. Create a declaration to set the `font-size` property to `120%`.
+ 
+    **Contrasting color schemes** can make your web page more visually appealing. For the rest of this exercise, you will create a CSS rule that will apply a color scheme of *light text/dark background*.
+
+3. Create a CSS rule with the class selector, `.dark`. 
+4. Create declarations to do the following: 
+   1. Set the `background-color` property to `darkslategrey`. 
+   1. Change the `color` property (text color) to `white`.
+5. On your page, apply this rule to one or more (but not all) of your `section` elements by adding a class attribute and the `dark` class (i.e., `class="dark"`).
+
+### Hints
+* *Don't forget that your CSS goes inside your `style` element!*
+* Class selectors start with a dot `.` followed by the name of the class, e.g. 
+
+```css
+.big { /* property: value; */ }`
+``` 
+
+<details>
+<summary>
+
+### Code snippets
+</summary>
+
+* The `h1` element in the finished project also has some `em` elements sprinkled in.
+
+```html
+<h1>Getting started with 
+  <span class="big">
+    <em>HTML</em> and <em>CSS</em>
+  </span>
+</h1>
+```
+
+</details>
+
+***
