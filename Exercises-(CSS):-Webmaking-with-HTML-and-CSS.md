@@ -160,3 +160,72 @@ section {
 </details>
 
 ***
+
+## Exercise 10: `margin` magic
+
+### Instructions
+
+Find your rules that use the `h1` & `section` selectors. Then, modify each rule to include declarations for the following properties:
+
+1. For your `section` rule, set the `margin` property to `auto`.
+2. For your `h1` rule, set the `margin` property to `auto` and the `text-align` property to `center`. 
+
+***
+
+## Polishing the design: Stretch concepts
+
+### `img` styling
+
+```css
+img {
+  max-width: 100%;
+}
+```
+
+### More `h1` styling
+
+```css
+h1 {
+  background-color: rgb(68, 68, 68);
+  max-width: 600px;
+  padding: 10px;
+  margin: auto;
+  text-align: center;
+
+  /* new properties 👇 */
+  text-transform: uppercase;
+  font-size:250%;
+  line-height: 1;
+}
+```
+
+### The `h1 em` selector
+* A selector that works based on the *relationship* between elements. It means "all `em` elements inside of `h1` elements" (of which there are 2).
+
+```css
+h1 em {
+  color:skyblue;
+}
+```
+
+### The header `img` element and `header-img` class
+
+```html
+<header>
+  <img class="header-img" src="https://picsum.photos/seed/qrst/800/250" alt="">
+  <h1>...</h1>
+</header>
+```
+
+```css
+.header-img {
+  display:block;
+  width:100%;
+  max-width:620px;
+  margin:auto;
+}
+```
+
+
+
+
