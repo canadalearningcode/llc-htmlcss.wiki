@@ -117,3 +117,46 @@ Let's write some CSS rules to change the background color of some of our element
 </details>
 
 ***
+
+## Exercise 8: `font-family`
+
+### Instructions
+
+*In this short exercise*, we'll create a rule for the `body` element and use it to change the typeface of the whole page. 
+
+1. Create a rule that uses `body` as a selector.
+2. Add a declaration to your new rule that sets the `font-family` property to `'Segoe UI', sans-serif` Be sure to include both the font name as well as the fallback typeface (`sans-serif`).
+
+That's it! Because of inheritance, every element contained in `body` (so, every element on the page) will use `body`'s value of `font-family`.
+
+***
+
+## Exercise 9: `max-width` & `padding`
+
+### Instructions
+
+Find your rules that use the `h1` & `section` selectors. Then, modify each rule to include declarations for the following properties:
+1. `max-width`, with a value between `500px` and `700px`. This is the horizontal width of the element.
+2. `padding`, with a value between `10px` and `20px`. 
+
+<details>
+<summary>
+
+### Code snippets
+</summary>
+
+```css
+h1 {
+  background-color: rgb(68,68,68);
+  max-width: /* ... */;
+  padding: /* ... */;
+}
+
+section {
+  background-color: lightgrey;
+  /* ... */
+}
+```
+</details>
+
+***
