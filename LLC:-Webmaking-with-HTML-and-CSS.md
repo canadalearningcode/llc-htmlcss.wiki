@@ -202,7 +202,19 @@
 
 ## CSS reference
 
-### Assorted CSS properties
+### CSS syntax
+
+```css
+selector { property: value; }
+```
+#### Selectors
+Patterns that are used to refer to specific elements on a web page.
+
+* **element type selector**— the name of the element type, e.g. `section` (to select all sections).
+* **class selector**— a dot `.` followed by the name of a class, e.g. `.big` (to select all elements with the `big` class). Classes are added to elements using the `class` HTML attribute, e.g., `<p class="big"> ... </p>` (a paragraph element with the `big` class).
+* **descendant selector**— an expression made of two or more selectors separated by a space ` `. Matches elements of the second (or later) selector that are contained within the first (or earlier) selectors, e.g., `h1 em` (selects all `em` elements that are contained in an `h1` element).
+
+#### Assorted CSS properties and values
 
 * `background-color`— The background color of an element.
 * `color`— The color of text inside an element.
@@ -210,13 +222,12 @@
 * `font-size`— The size of text when displayed in this element. The default `font-size` for most browsers is `16px`. Supports many different units for its value, most often as percentages (e.g., `150%`), pixels (e.g., `16px`), or ems (e.g., `1.5em`). 
 * `font-family`— The typeface used when displaying text in this element.
 * `line-height`— The vertical space for a line of text. Can be relative to font-size (e.g., `1.1`, `1.5em`, `115%`) or absolute (e.g., `18px`).
-* `margin` 
-* `max-width`
-* `padding`
-* `text-align`
-* `text-transform`
-* `width`
-
+* `margin`— The space (gap) between elements. Typically in `px` or `em`. 
+* `max-width`— The *maximum* horizontal width an element is allowed to expand to, i.e., it can be *smaller* than this value, but not larger.
+* `padding`— The space between the contents of an element and the border or edge of that element.
+* `text-align`— Text justification, typically `left`, `right`, or `center`.
+* `text-transform`— Changes the case or capitalization of the characters that are contained in this element, when they're being displayed (this is purely a cosmetic change, i.e. it doesn't affect the underlying HTML content).
+* `width`— Sets the horizontal width of an element. Note: if this is an absolute value (e.g., `700px`), the element will not shrink when the window becomes too narrow (see `max-width` instead). Can be a percentage (e.g., 85%), in which case the element *will* change size to maintain that percentage.
 
 ### Colours
 
@@ -239,8 +250,6 @@
   * `yellowgreen`
 
 * _A full list of named colours can be found in the [MDN Web Docs References - \<named-color\> (External link)](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color)_
-
-#### Hexadecimal
 
 #### RGB
 *[MDN Web Docs References - `rgb()`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgb)*
