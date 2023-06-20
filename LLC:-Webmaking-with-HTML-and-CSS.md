@@ -215,8 +215,25 @@ selector { property: value; }
 Patterns that are used to refer to specific elements on a web page.
 
 * **element type selector**— the name of the element type, e.g. `section` (to select all sections).
+
+```css
+section { /* ... */ }
+p { /* ... */ }
+```
+
 * **class selector**— a dot `.` followed by the name of a class, e.g. `.big` (to select all elements with the `big` class). Classes are added to elements using the `class` HTML attribute, e.g., `<p class="big"> ... </p>` (a paragraph element with the `big` class).
+
+```css
+.big { /* ... */ }
+.dark { /* ... */ }
+```
+
 * **descendant selector**— an expression made of two or more selectors separated by a space ` `. Matches elements of the second (or later) selector that are contained within the first (or earlier) selectors, e.g., `h1 em` (selects all `em` elements that are contained in an `h1` element).
+
+```css
+h1 em { /* ... */ }
+main section { /* ... */ }
+```
 
 #### Assorted CSS properties and values
 
