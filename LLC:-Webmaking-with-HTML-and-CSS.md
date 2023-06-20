@@ -1,16 +1,16 @@
-# Quick navigation
-
-* [HTML language reference](#html-reference) (👇 below)
-* [CSS language reference](#css-reference) (👇 below)
-* Exercise instructions (follow along):
-  * [[ HTML exercises (#1-4) | Exercises-(HTML):-Webmaking-with-HTML-and-CSS ]] 
-  * [[ CSS exercises & stretch concepts (#5-10) | Exercises-(CSS):-Webmaking-with-HTML-and-CSS ]]
-
 # Important links
 
 * Slides: [https://bit.ly/llc-html2](https://bit.ly/llc-html2) (Google Slides)
 * Learner reference: [https://bit.ly/llc-html2-refs](https://bit.ly/llc-html2-refs) 👈 *YOU ARE HERE*
 * Development environment & starter project: [https://bit.ly/llc-html2-ide](https://bit.ly/llc-html2-ide) (CodeSandbox.io)
+
+# Quick navigation
+
+* [HTML language reference](#html-reference) (👇 below)
+* [CSS language reference](#css-reference) (👇 below)
+* Exercise instructions (to follow along):
+  * [[ HTML exercises (#1-4) | Exercises-(HTML):-Webmaking-with-HTML-and-CSS ]] 
+  * [[ CSS exercises & stretch concepts (#5-10) | Exercises-(CSS):-Webmaking-with-HTML-and-CSS ]]
 
 # Learner references
 
