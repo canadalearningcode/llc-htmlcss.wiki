@@ -34,9 +34,11 @@
 ***
 
 #### Anchor
+
 ```html
 <a href="https://canadalearningcode.ca">Visit Canada Learning Code's website to find out about us</a>
 ```
+* Used to create clickable links on a page.
 
 ***
 
@@ -58,11 +60,13 @@
 ***
 
 #### Body
+
 ```html
 <body>
   <!-- web page content to be displayed goes in here -->
 </body>
 ```
+* All the elements contained within this element are displayed when a web page loads, as opposed to elements inside the `head` element which *aren't* displayed.
 
 ***
 
