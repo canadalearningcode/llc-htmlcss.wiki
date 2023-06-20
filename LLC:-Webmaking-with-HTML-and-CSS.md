@@ -202,7 +202,20 @@
 
 ## CSS reference
 
-### Properties
+### Assorted CSS properties
+
+* `background-color`— The background color of an element.
+* `color`— The color of text inside an element.
+* `display`— (*Advanced*) Determines the way that an element is placed/laid out relative to other elements. `block` elements are stacked on top of each other, whereas `inline` elements are placed side-by-side. *For a much deeper explanation, see [MDN Web Docs - display (external)](https://developer.mozilla.org/en-US/docs/Web/CSS/display) and [MDN Web Docs - Block and inline layout in normal flow (external)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flow_layout/Block_and_inline_layout_in_normal_flow).*
+* `font-size`— The size of text when displayed in this element. The default `font-size` for most browsers is `16px`. Supports many different units for its value, most often as percentages (e.g., `150%`), pixels (e.g., `16px`), or ems (e.g., `1.5em`). 
+* `font-family`— The typeface used when displaying text in this element.
+* `line-height`— The vertical space for a line of text. Can be relative to font-size (e.g., `1.1`, `1.5em`, `115%`) or absolute (e.g., `18px`).
+* `margin` 
+* `max-width`
+* `padding`
+* `text-align`
+* `text-transform`
+* `width`
 
 
 ### Colours
