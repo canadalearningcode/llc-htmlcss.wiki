@@ -93,7 +93,7 @@ Try to use at each element at least once!
 
 ***
 
-## Exercise 5: Sectioning elements
+## Exercise 4: Sectioning elements
 ### Instructions
 1. **Together:** Examine the text (with content elements added) in the `body` and add `header` and `main` elements to it.
 2. Examine the newly-created `main` element. Using `section` elements, divide `main` into sections. *Try to make at least `3` sections.*
